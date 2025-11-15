@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <form>
+            <h1>Job Application</h1>
+            <label for="name">Name :</label>
+            <input type="text" id="name" placeholder="Enter name">
+                        <br><br>
+            
+            <label for="email">Email :</label>
+            <input type="text" id="email" placeholder="Enter email">
+            <br><br>
+            <label for="Phone">Phone number :</label>
+            <input type="text" id="Phone" placeholder="Enter Phone number">
+            <br><br>
+            <label for="Resume">
+                Upload a file:
+            </label>
+            <input type="file" id="Resume">
+            <br><br>
+            <label for="experience">Experience(in years) :</label>
+            <br>
+            <br>
+            <input type="number" id="experience" >
+            <br><br>
+            <fieldset>
+                <legend> Skills : </legend>
+                <label for="html">HTML :</label>
+                <input type="checkbox"  name="checkbox" id="html">
+                 <br><br>
+                <label for="css">CSS :</label>
+                <input type="checkbox"  name="checkbox" id="css">
+                <br><br>
+                <label for="javascript">Javascript :</label>
+                <input type="checkbox"  name="checkbox" id="javascript">
+            </fieldset>
+            <br><br>
+            <label for="Qualification">Higher Education :</label>
+            <select name="Qualification" id="Qualification" >
+                <option value="None">none</option>
+                <option value="higher school">Higher school</option>
+                <option value="secondary school">Secondary school</option>
+                <option value="graduate">Graduate</option>
+                <option value="post-graduate">Post Graduate</option>
+                <option value="phd">Phd</option>
+                <option value="non traditional schooling">NTS</option>
+            </select>
+            <br><br>
+            <fieldset>
+                <legend>Availability :</legend>
+                <label for="fulltime" >Full Time :</label>
+                <input type="radio" id="fulltime" name="availability">
+                <br>
+                <label for="partime" >Part Time :</label>
+                <input type="radio" id="partime" name="availability">
+            </fieldset>
+            <br><br>
+            <label for="comments">Additional Comments :</label>
+            <br>
+            <textarea name="textarea" rows="5" cols="20" id="comments" placeholder="Comment here :"></textarea>
+
+
+        </form>
+    </body>
+</html>

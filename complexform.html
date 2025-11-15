@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Complex Forms</h2>
+    <form action="">
+        <fieldset>
+            <legend>Personal Information :</legend>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name">
+
+        <label for="email">Email id:</label>
+        <input type="text" id="email" name="email">
+
+        <label for="phone">Phone no:</label>
+        <input type="tel" id="phonne" name="phone">
+        <label for="dob">date of birth :</label>
+        <input type="date" name="dateofbirth" id="dob">
+
+        <p>Gender</p>
+        <label for="radio1">Male :</label>
+        <input type="radio" id="radio1" name="radio">
+
+        <label for="radio2">Female :</label>
+        <input type="radio" id="radio2" name="radio">
+
+        <label for="country">Country</label>
+        <select name="country" id="country">
+            <option value="Choose Country" selected>--Choose country--</option>
+            <option value="india">india</option>
+            <option value="us">us</option>
+            <option value="us">uk</option>
+        </select>
+        </fieldset>
+
+        <!-- another fieldset -->
+
+        <fieldset>
+            <legend>Address :</legend>
+            <label for="street">Street:</label>
+            <input type="text" name="street" id="street" placeholder="enter street address">
+            <br><br>
+
+            <label for="city">Street:</label>
+            <input type="text" name="city" id="city" placeholder="enter city ">
+            <br><br>
+            <label for="state">Street:</label>
+            <input type="text" name="state" id="state" placeholder="enter state ">
+            <br><br>
+            <label for="code">Street:</label>
+            <input type="text" name="code" id="code" placeholder="enter code ">
+        </fieldset>
+
+
+        <fieldset>
+            <legend>Other Information</legend>
+            <label for="comments">Comments :</label>
+            <br>
+            <textarea name="textarea" rows="5" cols="20" id="comments" placeholder="Comment here :"></textarea>
+
+            <br><br>
+
+            <input type="checkbox" id="agreement" name="agreement">
+            <label for="agreement"> : I agree to the terms of Service</label>
+
+        </fieldset>
+        <br>
+        <input type="submit" value="submit">
+    </form>
+</body>
+</html>
